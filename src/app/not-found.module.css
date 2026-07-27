@@ -1,0 +1,97 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #292955;
+  padding: 20px;
+}
+
+.card {
+  background: #272753;
+  border: 1.5px solid #10104e;
+  width: 100%;
+  max-width: 550px;
+  padding: 50px 40px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(255, 254, 254, 0.192);
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.icone {
+    font-size: 3rem;
+}
+
+.titulo {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #ecf2ff;
+  margin: 10px 0 0;
+}
+
+.subtitulo {
+    font-size: 2rem;
+    color: #dae5fc;
+    margin-bottom: 15px;
+}
+
+.mensagem {
+    color: #d2e5ff;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.botao {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.botao1,
+.botao2 {
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.botao1 {
+  background: #10104e;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  transition: all .3s ease;
+}
+
+.botao1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(252, 252, 252, 0.178);
+}
+
+.botao2 {
+  background: white;
+  color: #10104e;
+  border: 2px solid #10104e;
+  text-decoration: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  transition: all .3s ease;
+}
+
+.botao2:hover {
+  background: #dbe8ff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .3);
+}
