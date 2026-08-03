@@ -1,0 +1,33 @@
+.card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.205);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.icone {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    background-color: #dbeafe;
+    border-radius: 50%;
+    font-size: 2rem;
+}
+
+.card h2 {
+    margin: 1rem 0;
+    color: #3e1e8a;
+}
+
+.card p {
+    color: #475569;
+    line-height: 1.6;
+}
